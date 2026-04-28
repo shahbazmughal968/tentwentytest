@@ -48,7 +48,9 @@ export const useDashboard = () => {
         setTimesheets(payload.data);
       } catch (fetchError) {
         setError(
-          fetchError instanceof Error ? fetchError.message : "Something went wrong",
+          fetchError instanceof Error
+            ? fetchError.message
+            : "Something went wrong",
         );
       } finally {
         setIsLoading(false);

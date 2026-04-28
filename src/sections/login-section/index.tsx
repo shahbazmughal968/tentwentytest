@@ -95,7 +95,6 @@ export const LoginSection = () => {
                   >
                     Sign in
                   </button>
-
                 </Form>
               )}
             </Formik>
@@ -103,7 +102,7 @@ export const LoginSection = () => {
         </section>
 
         <section className="hidden w-1/2 bg-[#1C64F2] px-12 py-16 text-white md:flex md:items-center">
-          <div className="mx-auto max-w-[430px]">
+          <div className="mx-auto max-w-[720px]">
             <h2 className="mb-5 text-5xl font-semibold tracking-tight">
               ticktock
             </h2>
